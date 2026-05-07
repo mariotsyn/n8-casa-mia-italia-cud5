@@ -1,0 +1,58 @@
+{
+  "business": {
+    "name": "Casa Mia Italia",
+    "tagline": "El auténtico sabor de Italia en Alicante.",
+    "description": "Descubre un rincón de Italia en el corazón de Alicante. Casa Mia Italia te ofrece una experiencia culinaria auténtica con recetas tradicionales y un ambiente acogedor, avalado por una calificación de 4.8 estrellas.",
+    "phone": "",
+    "address": "C. de Juan de Herrera, 38, 03004 Alicante, España",
+    "email": "reservas@casamiaitalia.es",
+    "rating": 4.8,
+    "reviewCount": 98,
+    "hours": ["Monday: Closed","Tuesday: Closed","Wednesday: 2:00 – 3:30 PM, 8:30 – 10:00 PM","Thursday: 2:00 – 3:30 PM, 8:30 – 10:00 PM","Friday: 2:00 – 4:00 PM, 8:00 – 10:30 PM","Saturday: 2:00 – 4:00 PM, 8:30 – 10:30 PM","Sunday: 2:00 – 3:30 PM, 8:30 – 10:00 PM"]
+  },
+  "theme": {
+    "primary": "#2E4034",
+    "secondary": "#1A1A1A",
+    "accent": "#E4A84F",
+    "mode": "dark"
+  },
+  "hero": {
+    "headline": "Siente la pasión de Italia en cada plato.",
+    "subheadline": "Disfruta de nuestra cocina tradicional, elaborada con ingredientes frescos en un ambiente único y acogedor en el centro de Alicante.",
+    "cta1": { "text": "Reservar Mesa", "href": "#contact" },
+    "cta2": { "text": "Nuestra Carta", "href": "#services" },
+    "imageUrl": "https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=1200&q=80"
+  },
+  "services": [
+    { "icon": "🍝", "title": "Pasta Fresca Artesanal", "description": "Elaboramos nuestra pasta a diario siguiendo las recetas de la nonna para garantizar un sabor y una textura inigualables." },
+    { "icon": "🍕", "title": "Pizzas de Larga Fermentación", "description": "Nuestras masas reposan durante 48 horas, creando una base ligera y crujiente para los ingredientes más frescos." },
+    { "icon": "🍷", "title": "Selección de Vinos Italianos", "description": "Marida tu cena con nuestra cuidada selección de vinos, desde el Chianti clásico hasta tesoros de pequeñas bodegas." },
+    { "icon": "🍮", "title": "Postres Caseros", "description": "Termina tu experiencia con un dulce final. No te puedes perder nuestro auténtico tiramisú o la panna cotta." }
+  ],
+  "about": {
+    "title": "Nuestra Historia: Pasión por la Tradición",
+    "text": "Casa Mia Italia nació del sueño de traer un pedazo de nuestra tierra a Alicante. Somos una familia apasionada por la gastronomía, donde cada plato cuenta una historia y cada ingrediente es seleccionado con el máximo cuidado para respetar la tradición y la calidad.\n\nNuestro compromiso es ofrecer una experiencia que va más allá de la comida. Queremos que te sientas como en casa, disfrutando de un ambiente cercano y un servicio atento. Con una valoración de 4.8 estrellas, nuestros clientes nos avalan como un referente de la auténtica cocina italiana en la ciudad.",
+    "imageUrl": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1200&q=80"
+  },
+  "gallery": [
+    { "url": "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1200&q=80", "alt": "Plato gourmet servido en un ambiente elegante" },
+    { "url": "https://images.unsplash.com/photo-1466978913421-dad2ebd01d17?w=1200&q=80", "alt": "Ingredientes frescos de cocina italiana sobre una mesa rústica" },
+    { "url": "https://images.unsplash.com/photo-1497366216548-37526070297c?w=1200&q=80", "alt": "Interior del comedor, perfecto para eventos privados" },
+    { "url": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1200&q=80", "alt": "Entrada acogedora de nuestro restaurante en Alicante" }
+  ],
+  "testimonials": [
+    { "name": "Laura García", "stars": 5, "text": "Una experiencia increíble. La pasta carbonara es la mejor que he probado fuera de Roma. ¡Volveremos sin duda!" },
+    { "name": "Javier Martínez", "stars": 5, "text": "El ambiente es perfecto para una cena especial. El servicio fue muy atento y la comida, simplemente espectacular." },
+    { "name": "Sofía Pérez", "stars": 4, "text": "Nos encantó la pizza y los postres. El local es algo pequeño, así que recomiendo reservar, pero merece mucho la pena." }
+  ],
+  "contact": {
+    "title": "Reserva tu Mesa y Vive la Experiencia",
+    "subtitle": "Estamos deseando recibirte en el corazón de Alicante para una velada inolvidable. Encuéntranos en la dirección de abajo.",
+    "whatsappNumber": "",
+    "showMap": true,
+    "mapQuery": "Casa Mia Italia C. de Juan de Herrera, 38, 03004 Alicante, España"
+  },
+  "footer": {
+    "copyright": "© 2026 Casa Mia Italia"
+  }
+}
